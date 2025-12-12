@@ -1,38 +1,86 @@
-.App {
-  text-align: center;
+/* Basic Page Setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: "Poppins", sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Container - Full Screen Background */
+.container {
+  height: 100vh;
+  width: 100%;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  transition: background-color 0.4s ease;
+  padding: 20px;
+}
+
+/* Center Box */
+.content-box {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  padding: 30px 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.title {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #000;
+  font-weight: 600;
+}
+
+/* Display Color Code */
+.color-code {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.color-code span {
+  font-weight: bold;
+}
+
+/* Button Styles */
+.btn {
+  padding: 12px 25px;
+  background: #000;
   color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  transition: 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.btn:hover {
+  background: #444;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Responsive */
+@media (max-width: 480px) {
+  .content-box {
+    width: 100%;
+    padding: 25px 20px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .title {
+    font-size: 1.7rem;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .color-code {
+    font-size: 1rem;
   }
 }
